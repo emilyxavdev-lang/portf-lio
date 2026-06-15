@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Emily Xavier</title>
+  <link rel="stylesheet" href="styel.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+</head>
+
+<body>
+
+  <canvas id="stars-canvas"></canvas>
+  <div class="grid-overlay"></div>
+  <div id="cursor"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-logo">&lt;<span>Emily</span> /&gt;</div>
+    <ul class="nav-links">
+      <li><a href="#hero">Início</a></li>
+      <li><a href="#about">Sobre</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projetos</a></li>
+      <li><a href="#blog">Blog</a></li>
+      <li><a href="#contact">Contato</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-content">
+      <div class="hero-status">
+        <div class="hero-status-dot"></div>
+        Disponível para oportunidades
+      </div>
+      <h1 class="hero-title">
+        <span class="line-name">Olá, sou Emily</span>
+        <span class="line-role">Desenvolvedora</span>
+        <span class="line-role">front-end.</span>
+      </h1>
+      <p class="hero-desc">Transformando ideias complexas em código elegante. Apaixonada por tecnologia, performance e
+        experiências que fazem a diferença.</p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn-primary">Ver Projetos</a>
+        <a href="#contact" class="btn-outline">Entrar em Contato</a>
+        <!-- WhatsApp -->
+        <a href="https://wa.me/5519991256568?text=Olá%20quero%20mais%20informações" target="_blank"
+          class="social-link social-wa" title="WhatsApp" aria-label="WhatsApp">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path
+              d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="code-window">
+        <div class="code-topbar">
+          <div class="traffic">
+            <div class="traffic-dot t-red"></div>
+            <div class="traffic-dot t-yellow"></div>
+            <div class="traffic-dot t-green"></div>
+          </div>
+          <div class="code-lang" id="codeLang">HTML</div>
+        </div>
+        <div class="code-editor">
+          <div class="code-lines" id="codeLines"></div>
+          <div class="code-body" id="codeBody"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="about-grid reveal">
+      <div class="about-avatar-wrap">
+        <div class="about-avatar-bg">
+          <!-- Foto da Emily com moldura futurista -->
+          <img src="minhaft.jpg" alt="Emily Xavier" class="about-photo">
+          <div class="avatar-glow"></div>
+          <!-- Scan line effect -->
+          <div class="avatar-scan"></div>
+        </div>
+        <!-- Corner decorations -->
+        <div class="avatar-corner avatar-corner-tl"></div>
+        <div class="avatar-corner avatar-corner-tr"></div>
+        <div class="avatar-corner avatar-corner-bl"></div>
+        <div class="avatar-corner avatar-corner-br"></div>
+        <div class="about-badge">
+          <div>
+            <span class="badge-number">Front-End</span>
+            <div style="font-size:.75rem;color:var(--muted)">Projetos Desenvolvidos</div>
+          </div>
+        </div>
+      </div>
+      <div class="about-text">
+        <div class="section-label">// sobre mim</div>
+        <h2 class="section-title">Quem sou eu</h2>
+        <p>Olá! Sou Emily Xavier, estudante do último ano do curso Técnico em Informática no Instituto Federal de São
+          Paulo (IFSP), Campus Salto. Sou apaixonada por desenvolvimento front-end e pela criação de interfaces
+          modernas, intuitivas e visualmente atraentes.</p>
+        <p>Gosto de transformar ideias em experiências digitais funcionais, unindo criatividade, design e programação.
+          Estou sempre buscando aprimorar minhas habilidades, aprender novas tecnologias e desenvolver projetos que
+          entreguem qualidade e uma ótima experiência para o usuário.</p>
+        <div class="about-stats">
+          <div class="stat-card"><span class="stat-num">10+</span><span class="stat-label">Projetos Desenvolvidos</span>
+          </div>
+          <div class="stat-card"><span class="stat-num">3+</span><span class="stat-label">Anos de Estudos</span></div>
+          <div class="stat-card"><span class="stat-num">100%</span><span class="stat-label">Dedicação aos
+              Projetos</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- SKILLS — teclado com stack real da Emily -->
+  <section id="skills">
+    <div class="reveal">
+      <div class="section-label">// habilidades</div>
+      <h2 class="section-title">Linguagens & Ferramentas</h2>
+      <p style="color:var(--muted);max-width:520px;line-height:1.7;margin-top:.5rem;">Passe o mouse em uma tecla para
+        ver os detalhes da tecnologia.</p>
+    </div>
+    <div class="skills-layout reveal">
+      <div class="keyboard-scene">
+        <div class="keyboard" id="keyboard3d">
+
+          <!-- Row 1 -->
+          <div class="kb-row">
+            <!-- HTML -->
+            <div class="key" data-lang="HTML">
+              <svg class="key-logo-svg" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                <path d="M5 3l2.3 25.7L16 31l8.7-2.3L27 3z" fill="#e44d26" />
+                <path d="M16 28.4l7-1.9 1.9-21.5H16z" fill="#f16529" />
+                <path d="M11 13h5v-3H8.2l.8 9H16v-3h-4.7zm.4 5H8.5l.5 5.7L16 25.5v-3.1l-3.8-1z" fill="#ebebeb" />
+                <path d="M16 13v3h4.4l-.4 5-4 1.1v3.1l7.1-2-.1-.8-.9-10.4z" fill="#fff" />
+              </svg>
+              <span class="key-sub">HTML5</span>
+            </div>
+            <!-- CSS -->
+            <div class="key" data-lang="CSS">
+              <svg class="key-logo-svg" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                <path d="M5 3l2.3 25.7L16 31l8.7-2.3L27 3z" fill="#1572b6" />
+                <path d="M16 28.4l7-1.9 1.9-21.5H16z" fill="#33a9dc" />
+                <path d="M16 13.2h4.6l-.3 3.4-4.3 1.2v3.3l7.9-2.2.1-.8.9-9.9H16zm0-5h9.2l-.3 3H16z" fill="#fff" />
+                <path d="M16 13.2v3h-4.3l-.3-3.4H16zm0-5H7.1l.3 3H16z" fill="#ebebeb" />
+                <path d="M11.7 16.6l.3 3.6L16 21.4v-3.3z" fill="#ebebeb" />
+              </svg>
+              <span class="key-sub">CSS3</span>
+            </div>
+            <!-- JavaScript -->
+            <div class="key" data-lang="JS" style="min-width:66px">
+              <svg class="key-logo-svg" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                <rect width="32" height="32" rx="3" fill="#f7df1e" />
+                <path
+                  d="M18.8 24c.3.9.9 1.6 2.1 1.6 1 0 1.6-.5 1.6-1.1 0-.8-.6-1.1-1.8-1.5l-.6-.3c-1.8-.8-3-1.8-3-3.8 0-1.9 1.4-3.3 3.7-3.3 1.6 0 2.8.6 3.6 2l-2 1.3c-.4-.8-.9-1.1-1.6-1.1-.7 0-1.2.5-1.2 1.1 0 .7.5 1 1.6 1.5l.6.3c2.1.9 3.3 1.9 3.3 3.9 0 2.2-1.7 3.5-4 3.5-2.3 0-3.7-1.1-4.4-2.5zm-9.3.2c.2.7.6 1.3 1.5 1.3.7 0 1.2-.3 1.2-1.5v-7.9h2.5v8c0 2.5-1.5 3.6-3.6 3.6-1.9 0-3-1-3.6-2.2z" />
+              </svg>
+              <span class="key-sub">Script</span>
+            </div>
+            <!-- SQL -->
+            <div class="key" data-lang="SQL">
+              <svg class="key-logo-svg" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                <ellipse cx="16" cy="9" rx="11" ry="5" fill="#fb7185" />
+                <path d="M5 9v5c0 2.8 4.9 5 11 5s11-2.2 11-5V9" fill="none" stroke="#fb7185" stroke-width="1.5" />
+                <path d="M5 14v5c0 2.8 4.9 5 11 5s11-2.2 11-5v-5" fill="none" stroke="#fb7185" stroke-width="1.5" />
+                <ellipse cx="16" cy="9" rx="11" ry="5" fill="none" stroke="#fb7185" stroke-width="1.5" />
+              </svg>
+              <span class="key-sub">Database</span>
+            </div>
+            <!-- Java -->
+            <div class="key" data-lang="Java">
+              <svg class="key-logo-svg" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M11.8 21.8s-1.1.6.8.9c2.2.3 3.4.3 5.8-.3 0 0 .6.4 1.5.7-5.4 2.3-12.2-.1-8.1-1.3zm-.7-3s-1.2.9.7 1.1c2.4.3 4.4.3 7.7-.4 0 0 .5.4 1.2.6-6.8 2-14.4.2-9.6-1.3z"
+                  fill="#f89820" />
+                <path d="M17.1 11.4c1.4 1.6-.4 3-.4 3s3.5-1.8 1.9-4c-1.5-2.1-2.7-3.1 3.7-6.6 0 0-10 2.5-5.2 7.6z"
+                  fill="#f89820" />
+                <path
+                  d="M23.5 24.4s.8.7-1 1.2c-3.4 1-14.2 1.3-17.2 0-1.1-.5.9-1.2 1.6-1.3.7-.2 1-.2 1-.2-.9-.6-5.3 1.2-2.3 1.8 8.7 1.9 15.9-.9 17.9-1.5zm-11.4-5s-3.5.8-1.3 1.1c1 .1 3 .1 4.8-.1 1.5-.2 3-.5 3-.5s-.5.2-1 .5c-3.8 1-11.2.5-9.1-.5 1.9-.9 3.6-.5 3.6-.5zm6.4 3.6c3.9-2 2.1-3.9 1-3.6-.3.1-.4.2-.4.2s.1-.2.3-.3c2.3-.8 4.1 2.4-1 3.7z"
+                  fill="#f89820" />
+                <path
+                  d="M19.5 3S22.4 6 16.8 10.1C12.4 13.4 15.7 15.2 16.8 17.3c-2.8-2.5-4.8-4.7-3.4-6.8 2-3 7.6-4.4 6.1-7.5z"
+                  fill="#f89820" />
+                <path d="M12.3 29c3.7.2 9.5-.1 9.6-1.5 0 0-.3.6-3.1 1.1-3.2.6-7.1.5-9.4.1 0 0 .5.4 2.9.3z"
+                  fill="#f89820" />
+              </svg>
+              <span class="key-sub">Java</span>
+            </div>
+          </div>
+
+          <!-- Row 2 -->
+          <div class="kb-row">
+            <!-- Python -->
+            <div class="key" data-lang="Python">
+              <svg class="key-logo-svg" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M15.9 3C9.8 3 10.2 5.7 10.2 5.7v2.7h5.8v.8H8.2S4 8.7 4 15c0 6.2 3.4 6 3.4 6h2v-2.9s-.1-3.4 3.4-3.4h5.7s3.3.1 3.3-3.2V6.7C21.8 3.3 18.9 3 15.9 3zm-3.2 1.9c.6 0 1 .5 1 1s-.5 1-1 1-1-.5-1-1 .5-1 1-1z"
+                  fill="#4b8bbe" />
+                <path
+                  d="M16.1 29c6.1 0 5.7-2.7 5.7-2.7v-2.7h-5.8v-.8h7.8S28 22.3 28 16.1c0-6.2-3.4-6-3.4-6h-2v2.9s.1 3.4-3.4 3.4h-5.7s-3.3-.1-3.3 3.2v5.7C10.2 28.7 13.1 29 16.1 29zm3.2-1.9c-.6 0-1-.5-1-1s.5-1 1-1 1 .5 1 1-.5 1-1 1z"
+                  fill="#ffd43b" />
+              </svg>
+              <span class="key-sub">Python</span>
+            </div>
+            <!-- PHP -->
+            <div class="key" data-lang="PHP">
+              <svg class="key-logo-svg" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                <ellipse cx="16" cy="16" rx="14" ry="8" fill="#8892be" />
+                <path
+                  d="M10 12h2.8c1.5 0 2.5.7 2.5 2.2s-1 2.3-2.5 2.3H11v3.5H10zm1 1v2.6h1.6c.9 0 1.5-.4 1.5-1.3s-.6-1.3-1.5-1.3zM18 12l-1.4 8h1l.3-2h1.9l.3 2h1L19.7 12zm.1 4.8l.7-3.5.7 3.5zm3.3-4.8h2.8c1.5 0 2.5.7 2.5 2.2s-1 2.3-2.5 2.3H22.4v3.5H21zm1 1v2.6H24c.9 0 1.5-.4 1.5-1.3s-.6-1.3-1.5-1.3z"
+                  fill="#fff" />
+              </svg>
+              <span class="key-sub">PHP</span>
+            </div>
+            <!-- C++ -->
+            <div class="key" data-lang="CPP">
+              <svg class="key-logo-svg" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="16" cy="16" r="14" fill="#00599c" />
+                <path d="M10.5 20.5c-2.5-1.5-4-4-4-6.8 0-2.8 1.5-5.3 4-6.8l1 1.7c-1.8 1.1-3 3-3 5.1s1.2 4 3 5.1z"
+                  fill="#004482" />
+                <path d="M21.5 7c2.5 1.5 4 4 4 6.8 0 2.8-1.5 5.3-4 6.8l-1-1.7c1.8-1.1 3-3 3-5.1s-1.2-4-3-5.1z"
+                  fill="#659ad2" />
+                <path d="M16 8c4.4 0 8 3.6 8 8s-3.6 8-8 8-8-3.6-8-8 3.6-8 8-8z" fill="none" stroke="#00599c"
+                  stroke-width="0" />
+                <text x="16" y="20" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="9"
+                  fill="white">C++</text>
+              </svg>
+              <span class="key-sub">C++</span>
+            </div>
+            <!-- GitHub -->
+            <div class="key" data-lang="GitHub">
+              <svg class="key-logo-svg" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                <path fill-rule="evenodd" clip-rule="evenodd"
+                  d="M16 3C8.8 3 3 8.8 3 16c0 5.7 3.7 10.6 8.8 12.3.6.1.8-.3.8-.6v-2.1c-3.5.7-4.2-1.7-4.2-1.7-.6-1.4-1.4-1.8-1.4-1.8-1.1-.8.1-.8.1-.8 1.3.1 1.9 1.3 1.9 1.3 1.1 1.9 2.9 1.3 3.6 1 .1-.8.4-1.3.8-1.6-2.8-.3-5.7-1.4-5.7-6.1 0-1.4.5-2.5 1.3-3.4-.1-.3-.6-1.6.1-3.3 0 0 1-.3 3.4 1.3 1-.3 2-.4 3-.4s2 .2 3 .4c2.3-1.6 3.4-1.3 3.4-1.3.7 1.7.3 3 .1 3.3.8.9 1.3 2 1.3 3.4 0 4.8-2.9 5.8-5.7 6.1.5.4.9 1.2.9 2.4v3.5c0 .3.2.7.8.6C25.3 26.6 29 21.7 29 16 29 8.8 23.2 3 16 3z"
+                  fill="#f0f0f0" />
+              </svg>
+              <span class="key-sub">GitHub</span>
+            </div>
+            <!-- VS Code -->
+            <div class="key" data-lang="VSCode">
+              <svg class="key-logo-svg" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                <path d="M23.5 4.3L13 14.2 7.5 9.5 4 11.5v9l3.5 2 5.5-4.7 10.5 9.9 4.5-2.2V6.5z" fill="#007acc" />
+                <path d="M23.5 4.3l4.5 2.2v19l-4.5 2.2-10.5-9.9L7.5 22.5 4 20.5v-9l3.5-2 5.5 4.7z" fill="#1ba1e2" />
+                <path d="M4 11.5l3.5-2 5.5 4.7L4 20.5z" fill="#0065a9" />
+                <path d="M28 6.5l-4.5-2.2L13 14.2l10 9.5 5-2.2V6.5z" fill="#0065a9" opacity=".4" />
+              </svg>
+              <span class="key-sub">VS Code</span>
+            </div>
+          </div>
+
+          <!-- Row 3 -->
+          <div class="kb-row">
+            <!-- NetBeans -->
+            <div class="key" data-lang="NetBeans" style="min-width:72px">
+              <svg class="key-logo-svg" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                <rect width="32" height="32" rx="6" fill="#1b6ac6" />
+                <path d="M8 8l16 8-16 8z" fill="white" opacity=".8" />
+                <path d="M24 8v16" stroke="white" stroke-width="2.5" stroke-linecap="round" opacity=".8" />
+                <path d="M8 8v16" stroke="white" stroke-width="2.5" stroke-linecap="round" opacity=".4" />
+              </svg>
+              <span class="key-sub">NetBeans</span>
+            </div>
+            <!-- spacebar -->
+            <div class="key" style="min-width:280px;opacity:.4;cursor:default;pointer-events:none;">
+              <span
+                style="font-size:9px;letter-spacing:.12em;font-family:var(--font-mono);color:var(--muted)">SPACE</span>
+            </div>
+          </div>
+
+        </div>
+        <div class="keyboard-glow"></div>
+      </div>
+
+      <!-- MONITOR — unchanged -->
+      <div class="kb-monitor">
+        <div class="monitor-topbar">
+          <div class="monitor-dot"></div>
+          tech_monitor.exe
+        </div>
+        <div class="monitor-body">
+          <div class="monitor-idle" id="monitorIdle">
+            <div style="font-size:2rem;opacity:.3">⌨</div>
+            <span>Selecione uma tecla...</span>
+          </div>
+          <div class="monitor-content" id="monitorContent">
+            <div style="display:flex;align-items:center;gap:.8rem;flex-wrap:wrap;">
+              <div class="monitor-chip" id="monChip"></div>
+              <div class="monitor-lang-name" id="monName"></div>
+            </div>
+            <div class="monitor-lang-tagline" id="monTagline"></div>
+            <div>
+              <div class="monitor-lang-bar-label">Proficiência</div>
+              <div class="monitor-lang-bar-track">
+                <div class="monitor-lang-bar-fill" id="monBar"></div>
+              </div>
+            </div>
+            <div class="monitor-tags" id="monTags"></div>
+            <div class="monitor-snippet" id="monSnippet"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="reveal">
+      <div class="section-label">// portfólio</div>
+      <h2 class="section-title">Projetos em Destaque</h2>
+      <p style="color:var(--muted);max-width:520px;line-height:1.7;margin-top:.5rem;">Alguns dos meus melhores projetos realizados no último semestre.</p>
+
+    </div>
+
+    <!-- CUSTOM CODE ZONE 2 — Folder (tamanho corrigido) -->
+    <!-- <div id="custom-zone-2">
+      <div class="folder-display">
+        <div class="folder-display-label">// arquivos & registros</div>
+        <div class="folder-wrapper-sm">
+          <div class="folder" id="folderEl">
+            <div class="folder__back">
+              <div class="paper paper-1"></div>
+              <div class="paper paper-2"></div>
+              <div class="paper paper-3"></div>
+              <div class="folder__front"></div>
+              <div class="folder__front right"></div>
+            </div>
+          </div>
+        </div>
+        <p style="font-size:.75rem;color:var(--muted);font-family:var(--font-mono);margin-top:1.2rem;">Clique na pasta
+          para abrir</p>
+      </div>
+    </div> -->
+
+    <!-- SHOWROOM — monitores com imagens reais -->
+    <div class="reveal" style="margin-top:2rem;margin-bottom:3.5rem;">
+      <p style="color:var(--muted);font-size:.85rem;margin-bottom:1.5rem;">Visualização em dispositivos reais</p>
+      <div class="showroom-stage">
+
+        <div class="monitor-frame">
+          <div class="monitor-body-frame mon-lg">
+            <img src="projeto.jpg" alt="Projeto 1" class="monitor-screen"
+              onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+            <div class="monitor-screen-placeholder" style="display:none">
+              <span class="ph-icon">🖥</span><span>Projeto 1</span>
+            </div>
+          </div>
+          <div class="monitor-stand-neck"></div>
+          <div class="monitor-stand-base"></div>
+          <div class="monitor-label">Projeto Ecomar</div>
+        </div>
+
+        <div class="monitor-frame">
+          <div class="monitor-body-frame mon-md" style="margin-bottom:10px;">
+            <img src="projeto2.jpg" alt="Projeto 2" class="monitor-screen"
+              onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+            <div class="monitor-screen-placeholder" style="display:none">
+              <span class="ph-icon">🖥</span><span>Projeto 2</span>
+            </div>
+          </div>
+          <div class="monitor-stand-neck"></div>
+          <div class="monitor-stand-base"></div>
+          <div class="monitor-label">Projeto Letromar</div>
+        </div>
+
+        <div class="monitor-frame">
+          <div class="monitor-body-frame mon-sm">
+            <img src="projeto3.jpg" alt="Projeto 3" class="monitor-screen"
+              onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+            <div class="monitor-screen-placeholder" style="display:none">
+              <span class="ph-icon">🖥</span><span>Projeto 3</span>
+            </div>
+          </div>
+          <div class="monitor-stand-neck"></div>
+          <div class="monitor-stand-base"></div>
+          <div class="monitor-label">Projeto hamburgueria</div>
+        </div>
+
+        <div class="phone-frame">
+          <div class="phone-screen">
+            <img src="projeto4.jpg" alt="Projeto Mobile" style="width:100%;height:100%;object-fit:cover;"
+              onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+            <div class="phone-screen-placeholder" style="display:none">
+              <span style="font-size:1.2rem;opacity:.25">📱</span><span>App Mobile</span>
+            </div>
+          </div>
+          <div class="phone-glare"></div>
+        </div>
+
+      </div>
+
+      <div class="showroom-info">
+        <div class="showroom-info-card">
+          <div class="showroom-info-label">// monitor 1</div>
+          <div class="showroom-info-title">Projeto Ecomar</div>
+          <div class="showroom-info-tech">HTML · CSS · JavaScript</div>
+        </div>
+        <div class="showroom-info-card">
+          <div class="showroom-info-label">// monitor 2</div>
+          <div class="showroom-info-title">Projeto Letromar</div>
+          <div class="showroom-info-tech">HTML · CSS · JavaScript</div>
+        </div>
+        <div class="showroom-info-card">
+          <div class="showroom-info-label">// monitor 3</div>
+          <div class="showroom-info-title">Projeto hamburgueria</div>
+          <div class="showroom-info-tech">JavaScript · CSS · HTML</div>
+        </div>
+
+        <div class="showroom-info-card">
+          <div class="showroom-info-label">// mobile</div>
+          <div class="showroom-info-title">Projeto Mobile</div>
+          <div class="showroom-info-tech">HTML · CSS · JS</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project cards com efeito 3D tilt -->
+    <div class="projects-grid">
+      <div class="project-card tilt-card reveal">
+        <div class="project-card-glow" style="background:radial-gradient(circle,rgba(56,189,248,.18),transparent)">
+        </div>
+        <div class="tilt-card-inner">
+          <div class="project-type" style="color:var(--neon-blue)">// Web App</div>
+          <div class="project-title">Projeto Ecomar</div>
+          <div class="project-desc">Aplicação web desenvolvida para o projeto IF Ciência do Instituto Federal, com o
+            objetivo de organizar e apresentar informações de forma clara, intuitiva e acessível. A plataforma foi
+            pensada para facilitar a navegação dos usuários, centralizando conteúdos de maneira estruturada e melhorando
+            a experiência na consulta de informações acadêmicas e científicas.</div>
+          <div class="project-tech"><span class="tech-tag">HTML</span><span class="tech-tag">CSS</span><span
+              class="tech-tag">JavaScript</span></div>
+          <div class="project-links"><a href="https://emilyxav14.github.io/ECOMAR/" class="project-link">↗ Live</a><a
+              href="https://github.com/emilyxav14" class="project-link">GitHub</a></div>
+        </div>
+      </div>
+      <div class="project-card tilt-card reveal">
+        <div class="project-card-glow" style="background:radial-gradient(circle,rgba(167,139,250,.18),transparent)">
+        </div>
+        <div class="tilt-card-inner">
+          <div class="project-type" style="color:var(--neon-purple)">// JavaScript</div>
+          <div class="project-title">Projeto hamburgueria</div>
+          <div class="project-desc">Aplicação web desenvolvida com foco em comércios alimentícios que trabalham com
+            cardápios digitais. O sistema foi pensado para facilitar a navegação dos clientes, permitindo uma
+            visualização clara e organizada dos produtos, além de melhorar a experiência de compra e a apresentação do
+            negócio no ambiente online.</div>
+          <div class="project-tech"><span class="tech-tag">JavaScript</span><span class="tech-tag">CSS</span><span
+              class="tech-tag">HTML</span></div>
+          <div class="project-links"><a href="https://github.com/emilyxav14"
+              class="project-link">↗ Live</a><a href="https://github.com/emilyxav14" class="project-link">GitHub</a>
+          </div>
+        </div>
+      </div>
+      <div class="project-card tilt-card reveal">
+        <div class="project-card-glow" style="background:radial-gradient(circle,rgba(74,222,128,.15),transparent)">
+        </div>
+        <div class="tilt-card-inner">
+          <div class="project-type" style="color:var(--neon-green)">// Python</div>
+          <div class="project-title">Projestos JavaScript</div>
+          <div class="project-desc">Exercícios desenvolvidos no último semestre com foco em JavaScript, aplicando lógica
+            de programação e conceitos fundamentais da linguagem.</div>
+          <div class="project-tech"><span class="tech-tag">JavaScript</span></div>
+          <div class="project-links"><a href="https://github.com/emilyxav14/Trabalho-e-lista-de-atividade-amanda"
+              class="project-link">↗ Live</a><a href="https://github.com/emilyxav14" class="project-link">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- SEÇÃO DIFERENCIAL — Terminal Interativo -->
+  <section id="terminal-section" class="terminal-section-wrap">
+    <div class="reveal">
+      <div class="section-label">// experiência interativa</div>
+      <h2 class="section-title">Terminal <span
+          style="background:linear-gradient(90deg,var(--neon-blue),var(--neon-purple));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Pessoal</span>
+      </h2>
+      <p style="color:var(--muted);max-width:520px;line-height:1.7;margin-top:.5rem;">Conheça mais sobre mim digitando
+        comandos</p>
+      <p style="color:var(--muted);max-width:520px;line-height:1.7;margin-top:.5rem;">Faça como um verdadeiro dev</p>
+    </div>
+    <div class="terminal-window reveal">
+      <div class="terminal-topbar">
+        <div class="traffic">
+          <div class="traffic-dot t-red"></div>
+          <div class="traffic-dot t-yellow"></div>
+          <div class="traffic-dot t-green"></div>
+        </div>
+        <span class="terminal-title">emily@portfolio:~$</span>
+      </div>
+      <div class="terminal-body" id="terminalBody">
+        <div class="term-line"><span class="term-prompt">emily@portfolio:~$</span> <span class="term-cmd">whoami</span>
+        </div>
+        <div class="term-output">Emily Xavier — Desenvolvedora Front-End · IFSP Campus Salto</div>
+        <div class="term-line"><span class="term-prompt">emily@portfolio:~$</span> <span class="term-cmd">cat
+            skills.txt</span></div>
+        <div class="term-output">HTML5, CSS3, JavaScript, Python, Java, PHP, C++, SQL<br>GitHub, VS Code, NetBeans</div>
+        <div class="term-line"><span class="term-prompt">emily@portfolio:~$</span> <span class="term-cmd">cat
+            about.txt</span></div>
+        <div class="term-output">Último ano do Técnico em Informática @ IFSP Salto<br>Apaixonada por UI/UX e
+          desenvolvimento front-end<br>Transformo ideias em interfaces elegantes </div>
+        <div class="term-line"><span class="term-prompt">emily@portfolio:~$</span> <span class="term-cursor-line"><span
+              id="termTyped"></span><span class="term-blink">▋</span></span></div>
+      </div>
+      <div class="terminal-input-row">
+        <span class="term-prompt-static">emily@portfolio:~$</span>
+        <input type="text" id="termInput" class="terminal-input" placeholder="Digite 'help' para ver os comandos disponíveis." 
+          autocomplete="off" spellcheck="false">
+      </div>
+      <div class="terminal-hint">Tente: <span>help</span> · <span>contact</span> · <span>github</span> ·
+        <span>clear</span></div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- CUSTOM CODE ZONE 1 — Card Swap -->
+  <div id="custom-zone-1">
+    <div class="custom-zone-label">// destaque · valores</div>
+    <div class="cz-inner">
+      <div class="cz-header">
+        <div class="cz-title">O que eu entrego</div>
+        <div class="cz-subtitle">Princípios que guiam cada projeto</div>
+      </div>
+      <div class="card-swap-host">
+        <div class="wrapper">
+          <div class="card-swap-container">
+            <div class="card">
+              <!-- <div class="card-icon">⚡</div> -->
+              <h3>Performance</h3>
+              <p>Código otimizado para experiências ultra-rápidas e fluidas</p>
+            </div>
+            <div class="card">
+              <!-- <div class="card-icon">🎨</div> -->
+              <h3>Design</h3>
+              <p>Interfaces modernas que encantam e convertem visitantes</p>
+            </div>
+            <div class="card">
+              <!-- <div class="card-icon">♿</div> -->
+              <h3>Acessibilidade</h3>
+              <p>Sites inclusivos, semânticos e pensados para todos</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- BLOG -->
+  <section id="blog">
+    <div class="reveal">
+      <div class="section-label">// blog & diário</div>
+      <h2 class="section-title">Jornada & Experiências</h2>
+      <p style="color:var(--muted);max-width:520px;line-height:1.7;margin-top:.5rem;">Bastidores da minha trajetória,
+        projetos em desenvolvimento e reflexões sobre tecnologia.</p>
+    </div>
+
+    <!-- CUSTOM CODE ZONE 2 — Folder (tamanho corrigido) -->
+    <div id="custom-zone-2">
+      <div class="folder-display">
+        <div class="folder-display-label">// arquivos & registros</div>
+        <div class="folder-wrapper-sm">
+          <div class="folder" id="folderEl">
+            <div class="folder__back">
+              <div class="paper paper-1"></div>
+              <div class="paper paper-2"></div>
+              <div class="paper paper-3"></div>
+              <div class="folder__front"></div>
+              <div class="folder__front right"></div>
+            </div>
+          </div>
+        </div>
+        <p style="font-size:.75rem;color:var(--muted);font-family:var(--font-mono);margin-top:1.2rem;">Clique na pasta
+          para abrir</p>
+      </div>
+    </div>
+
+    <div class="blog-grid">
+      <div class="blog-card reveal">
+        <div class="blog-card-thumb" style="background:linear-gradient(135deg,#0f1e38,#160a2e);">
+          <div class="blog-card-thumb-glow"
+            style="background:radial-gradient(circle at 30% 50%,rgba(167,139,250,.3),transparent)"></div>🎓
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-card-meta">
+            <span class="blog-cat"
+              style="background:rgba(167,139,250,.1);color:var(--neon-purple);border:1px solid rgba(167,139,250,.2);">aprendizados</span>
+            <span class="blog-date">Jan 2026</span>
+          </div>
+          <div class="blog-card-title">Minha trajetória no curso de TI</div>
+          <div class="blog-card-excerpt">Do primeiro "Hello World" aos projetos mais complexos — como o curso moldou
+            minha visão sobre tecnologia e desenvolvimento.</div>
+        </div>
+        <div class="blog-card-footer">
+          <a href="#" class="blog-read-more">Ler mais →</a>
+          <div class="blog-card-dots">
+            <div class="blog-dot"></div>
+            <div class="blog-dot"></div>
+            <div class="blog-dot"></div>
+          </div>
+        </div>
+      </div>
+      <div class="blog-card reveal">
+        <div class="blog-card-thumb" style="background:linear-gradient(135deg,#0a1e1a,#061410);">
+          <div class="blog-card-thumb-glow"
+            style="background:radial-gradient(circle at 70% 50%,rgba(74,222,128,.25),transparent)"></div>🚀
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-card-meta">
+            <span class="blog-cat"
+              style="background:rgba(74,222,128,.1);color:var(--neon-green);border:1px solid rgba(74,222,128,.2);">Em
+              Dev</span>
+            <span class="blog-date">Mar 6</span>
+          </div>
+          <div class="blog-card-title">Projeto em construção: bastidores</div>
+          <div class="blog-card-excerpt">Acompanhe o processo de construção do meu projeto mais ambicioso — decisões
+            técnicas, desafios e aprendizados em tempo real.</div>
+        </div>
+        <div class="blog-card-footer">
+          <a href="#" class="blog-read-more">Ler mais →</a>
+          <div class="blog-card-dots">
+            <div class="blog-dot"></div>
+            <div class="blog-dot"></div>
+            <div class="blog-dot"></div>
+          </div>
+        </div>
+      </div>
+      <div class="blog-card reveal">
+        <div class="blog-card-thumb" style="background:linear-gradient(135deg,#0a1628,#0d1e38);">
+          <div class="blog-card-thumb-glow"
+            style="background:radial-gradient(circle at 50% 30%,rgba(56,189,248,.25),transparent)"></div>💡
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-card-meta">
+            <span class="blog-cat"
+              style="background:rgba(56,189,248,.1);color:var(--neon-blue);border:1px solid rgba(56,189,248,.2);">Tech</span>
+            <span class="blog-date">Mai 2026</span>
+          </div>
+          <div class="blog-card-title">O que aprendi em 3 anos de programação</div>
+          <div class="blog-card-excerpt">Reflexões honestas sobre a jornada de aprendizado contínuo, os erros que me
+            ensinaram mais e as conquistas que me motivaram.</div>
+        </div>
+        <div class="blog-card-footer">
+          <a href="#" class="blog-read-more">Ler mais →</a>
+          <div class="blog-card-dots">
+            <div class="blog-dot"></div>
+            <div class="blog-dot"></div>
+            <div class="blog-dot"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- CUSTOM ZONE 3 — Galeria IFSP (iframe melhorado) -->
+  <div class="custom-zone-placeholder">
+    <div class="czp-header">
+      <div class="czp-header-label">// galeria · IFSP</div>
+      <div class="czp-header-title">Momentos & Registros</div>
+    </div>
+    <!-- !! ZONA #3 — iframe da galeria de fotos, com visual aprimorado !! -->
+    <div class="czp-inner czp-gallery">
+      <iframe src="fotoifsp/foto.html" class="czp-iframe"></iframe>
+      <div class="czp-gallery-overlay"></div>
+    </div>
+  </div>
+
+  <!-- CUSTOM ZONE 4 — Reservada -->
+  <!-- <div class="custom-zone-placeholder" style="padding-top:1rem;"> -->
+    <!-- !! ZONA RESERVADA #4 — cole seu código personalizado dentro de .czp-inner !! -->
+    <!-- <div class="czp-inner czp-reserved">
+      <div class="czp-reserved-icon">⬡</div>
+      <div class="czp-label">// código personalizado #4</div>
+      <p class="czp-note">/* Área reservada para futura integração */</p>
+      <p class="czp-note" style="font-size:.7rem;opacity:.4;margin-top:.3rem;">Substitua este bloco pelo componente
+        desejado</p>
+    </div>
+  </div> -->
+
+  <div class="divider"></div>
+
+  <!-- CONTACT -->
+  <section id="contact" style="margin:0 auto;">
+    <div class="contact-glow"></div>
+    <div class="reveal">
+      <div class="section-label">// contato</div>
+      <h2 class="section-title">Vamos Trabalhar Juntos</h2>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:2rem;">
+        <a href="mailto:emilyxavierdeoliveirat@gmail.com" class="contact-email">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="2" y="4" width="20" height="16" rx="2" />
+            <path d="m2 7 8.5 6 3.5-2.5L22 7" />
+          </svg>
+          emilyxavierdeoliveirat@gmail.com
+        </a>
+        <!-- Ícones futuristas: Instagram · WhatsApp · GitHub · Email -->
+        <div class="social-links">
+          <!-- Instagram -->
+          <a href="https://www.instagram.com/emilyxavier_14?igsh=MTVweXRmcHFsMHdtcw==" target="_blank"
+            class="social-link social-ig" title="Instagram" aria-label="Instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <rect x="2" y="2" width="20" height="20" rx="5" />
+              <circle cx="12" cy="12" r="4" />
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+            </svg>
+          </a>
+          <!-- WhatsApp -->
+          <a href="https://wa.me/5519991256568?text=Olá%20quero%20mais%20informações" target="_blank"
+            class="social-link social-wa" title="WhatsApp" aria-label="WhatsApp">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path
+                d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+            </svg>
+          </a>
+          <!-- GitHub -->
+          <a href="https://github.com/emilyxav14" target="_blank" class="social-link social-gh" title="GitHub"
+            aria-label="GitHub">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path
+                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+          <!-- Email -->
+          <a href="mailto:emilyxav14@gmail.com" class="social-link social-em" title="E-mail" aria-label="E-mail">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <rect x="2" y="4" width="20" height="16" rx="2" />
+              <path d="m2 7 10 6 10-6" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span style="color:var(--neon-blue);font-family:var(--font-mono)">&lt;/&gt;</span>&nbsp;
+    Emily Xavier · Desenvolvido com paixão
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

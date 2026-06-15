@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeria IFSP</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body {
+      width: 100%; height: 100%;
+      background: #040710;
+      overflow: hidden;
+      font-family: 'Courier New', monospace;
+    }
+
+    .frame {
+      width: 100%; height: 100%;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* scanlines */
+    .frame::after {
+      content: '';
+      position: absolute; inset: 0;
+      background: repeating-linear-gradient(
+        0deg,
+        rgba(0,0,0,.08) 0px,
+        rgba(0,0,0,.08) 1px,
+        transparent 1px,
+        transparent 3px
+      );
+      pointer-events: none;
+      z-index: 3;
+    }
+
+    img {
+      width: 100%; height: 100%;
+      object-fit: cover;
+      display: block;
+      filter: brightness(.92) saturate(1.05) contrast(1.05);
+    }
+
+    /* neon border overlay */
+    .neon-border {
+      position: absolute; inset: 0;
+      border: 1px solid rgba(56,189,248,.15);
+      pointer-events: none; z-index: 4;
+    }
+
+    /* corner brackets */
+    .corner {
+      position: absolute;
+      width: 20px; height: 20px;
+      z-index: 5;
+    }
+    .tl { top: 8px; left: 8px; border-top: 2px solid #38bdf8; border-left: 2px solid #38bdf8; }
+    .tr { top: 8px; right: 8px; border-top: 2px solid #38bdf8; border-right: 2px solid #38bdf8; }
+    .bl { bottom: 8px; left: 8px; border-bottom: 2px solid #38bdf8; border-left: 2px solid #38bdf8; }
+    .br { bottom: 8px; right: 8px; border-bottom: 2px solid #38bdf8; border-right: 2px solid #38bdf8; }
+
+    /* scan line */
+    .scan {
+      position: absolute; left: 0; right: 0; height: 2px;
+      background: linear-gradient(90deg, transparent, rgba(56,189,248,.6), transparent);
+      animation: scan 4s ease-in-out infinite;
+      z-index: 4; pointer-events: none;
+    }
+    @keyframes scan {
+      0%   { top: 0; opacity: 0; }
+      10%  { opacity: 1; }
+      90%  { opacity: 1; }
+      100% { top: 100%; opacity: 0; }
+    }
+
+    /* label */
+    .label {
+      position: absolute;
+      bottom: 16px; left: 16px;
+      background: rgba(4,7,16,.85);
+      border: 1px solid rgba(56,189,248,.25);
+      border-radius: 6px;
+      padding: .3rem .75rem;
+      font-size: .68rem;
+      color: #38bdf8;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      z-index: 6;
+      backdrop-filter: blur(8px);
+    }
+
+    /* vignette */
+    .vignette {
+      position: absolute; inset: 0;
+      background: radial-gradient(ellipse at center, transparent 55%, rgba(4,7,16,.45) 100%);
+      pointer-events: none; z-index: 2;
+    }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <img src="galeria.jpg" alt="Galeria IFSP">
+    <div class="vignette"></div>
+    <div class="neon-border"></div>
+    <div class="scan"></div>
+    <div class="corner tl"></div>
+    <div class="corner tr"></div>
+    <div class="corner bl"></div>
+    <div class="corner br"></div>
+    <div class="label">// IFSP Campus Salto</div>
+  </div>
+</body>
+</html>
